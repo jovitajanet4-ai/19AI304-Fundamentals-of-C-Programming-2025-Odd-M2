@@ -173,6 +173,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   Else, print that the number is not prime.
 ### Step 7:   
   Stop
+  
 # Program:
 #include <stdio.h>
 int main(){
@@ -246,6 +247,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   Increase i and repeat Step 6.
 ### Step 8:   
   Stop
+  
 # Program:
 #include <stdio.h>
 int main(){
@@ -325,6 +327,7 @@ int main(){
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  
 #program :
 #include <stdio.h>
 int main() {
@@ -341,9 +344,9 @@ int main() {
     }
     return 0;
 }
+
 #output:
 <img width="1912" height="921" alt="image" src="https://github.com/user-attachments/assets/666b9ddc-d0e2-4f18-85aa-6237806d8da1" />
-
 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
