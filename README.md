@@ -55,8 +55,8 @@
   Else, print Grade F.
 ### Step 11:
   Stop
+  
 # Program:
-
 
 #include <stdio.h>
 int main()
@@ -85,7 +85,6 @@ int main()
     }
     return 0;
 }
-
 
 # Output:
 
@@ -123,7 +122,6 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # Program:
 
-
 #include <stdio.h>
 int main(){
     int i;
@@ -132,6 +130,7 @@ int main(){
     }
     return 0;
 }
+
 
 # Output:
 
@@ -181,7 +180,6 @@ Thus, the program was implemented and executed successfully, and the required ou
   
 # Program:
 
-
 #include <stdio.h>
 int main(){
     int n, i, count = 0;
@@ -203,7 +201,6 @@ int main(){
     }
     return 0;
 }
-
 
 # Output:
 
@@ -257,7 +254,6 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
   
 # Program:
-
 
 #include <stdio.h>
 int main(){
@@ -341,7 +337,6 @@ int main(){
   
 #program :
 
-
 #include <stdio.h>
 int main() {
     int i, j;
@@ -357,7 +352,6 @@ int main() {
     }
     return 0;
 }
-
 
 #output:
 <img width="1912" height="921" alt="image" src="https://github.com/user-attachments/assets/666b9ddc-d0e2-4f18-85aa-6237806d8da1" />
