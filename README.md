@@ -56,8 +56,8 @@
 ### Step 11:
   Stop
   
-# Program:
-
+##Program:
+```c
 #include <stdio.h>
 int main()
 {
@@ -85,7 +85,7 @@ int main()
     }
     return 0;
 }
-
+```
 # Output:
 
 <img width="1907" height="930" alt="image" src="https://github.com/user-attachments/assets/724723aa-b7c1-44db-8133-7d9fd159d65b" />
@@ -120,8 +120,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6: 
   Stop
 
-# Program:
-
+## Program:
+```c
 #include <stdio.h>
 int main(){
     int i;
@@ -130,7 +130,7 @@ int main(){
     }
     return 0;
 }
-
+```
 
 # Output:
 
@@ -178,8 +178,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
   
-# Program:
-
+## Program:
+```c
 #include <stdio.h>
 int main(){
     int n, i, count = 0;
@@ -201,7 +201,7 @@ int main(){
     }
     return 0;
 }
-
+```
 # Output:
 
 <img width="1912" height="912" alt="image" src="https://github.com/user-attachments/assets/fb713c3b-d8e8-4af6-82d0-73248df06d5c" />
@@ -253,8 +253,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
   
-# Program:
-
+## Program:
+```c
 #include <stdio.h>
 int main(){
     int i, j;
@@ -275,7 +275,7 @@ int main(){
     }
     return 0;
 }
-
+```
 
 # Output:
 
@@ -335,8 +335,8 @@ int main(){
 ### Step 8:
   Stop
   
-#program :
-
+## program :
+```c
 #include <stdio.h>
 int main() {
     int i, j;
@@ -352,7 +352,7 @@ int main() {
     }
     return 0;
 }
-
+```
 #output:
 <img width="1912" height="921" alt="image" src="https://github.com/user-attachments/assets/666b9ddc-d0e2-4f18-85aa-6237806d8da1" />
 
